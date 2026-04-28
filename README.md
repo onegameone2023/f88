@@ -1,1 +1,1 @@
-https://nongdanchanvit8899.online/api/game
+https://nhomblackfirday.com/api/game
